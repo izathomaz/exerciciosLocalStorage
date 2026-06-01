@@ -3,3 +3,16 @@
     padding: 0;
     box-sizing: border-box;
 }
+body{
+    background-color: aliceblue;
+    color: black;
+}
+form{
+    background-color: rgb(181, 191, 200);
+    color: black;
+    border-radius: 8px;
+
+}
+.cadastrar{
+background-color: rgb(117, 174, 224);
+    }
